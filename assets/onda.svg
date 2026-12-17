@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 52" fill="#d6ff39">
+  <circle cx="53" cy="17" r="8.5"/>
+  <path d="M5 23 29 3Q33 0 37 3l11 5a13 13 0 0 0-5 8L33 10l-8 8 17 11C24 30 23 16 5 23Z"/>
+  <path id="ola" d="M1 34Q15 19 34 28T71 26Q59 44 36 36T1 34Z"/>
+  <use href="#ola" y="12"/>
+</svg>
